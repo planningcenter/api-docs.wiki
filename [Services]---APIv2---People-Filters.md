@@ -43,9 +43,9 @@ The `/people` endpoint allows some complex queries to find people.  They are all
 
   `?where[tag_group_ids][]=2&where[tag_group_ids][]=3`
 
-  Passing the positive `id` include any person with a tag in that group assigned to them. e.g. `where[tag_group_ids][]=2`
+  Passing the positive `id` will include any person with a tag in that group assigned to them. e.g. `where[tag_group_ids][]=2`
 
-  Passing the negative `id` excludes any person with a tag in the group assigned to them. e.g. `where=[tag_group_ids][]=-2`
+  Passing the negative `id` will excludes any person with a tag in the group assigned to them. e.g. `where=[tag_group_ids][]=-2`
 
 - `tag_ids`
 
