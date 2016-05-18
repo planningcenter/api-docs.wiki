@@ -57,7 +57,7 @@ The `/people` endpoint allows some complex queries to find people.  They are all
 
   An array of `Team#id`s.
 
-  `?where[team_id][]=1&where[team_id][]=2`
+  `?where[team_ids][]=1&where[team_ids][]=2`
 
 - `team_leader`
 
